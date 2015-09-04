@@ -164,10 +164,6 @@ Most web browsers are set to accept cookies by default. If you prefer, you can u
 
 You may opt out of receiving any promotional emails from us by following the instructions in those emails. If you opt out, we may still send you non-promotional communications, such as those about your account or our ongoing business relations.
 
-### Your California Privacy Rights
-
-California law permits residents of California to request certain details about how their information is shared with third parties for direct marketing purposes.  If you are a California resident and would like to make such a request, please contact us at codeinfaith.io@gmail.com.  However, please note that under the law, Services such as ours that permit California residents to opt in to, or opt out of, this type of sharing are not required to provide such information upon receiving a request, but rather may respond by notifying the user of his or her right to prevent the disclosure.  To opt out of having information about you shared with third parties for direct marketing purposes, please contact codeinfaith.io@gmail.com
-
 ## Contact Us
 
 If you have any questions about this privacy policy, please contact us via codeinfaith.io@gmail.com
