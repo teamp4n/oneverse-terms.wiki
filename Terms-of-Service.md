@@ -1,75 +1,77 @@
-# INTRODUCTION
+# One Verse BIBLE PRIVACY POLICY
 
-This Agreement contains the complete terms and conditions that apply to your participation in our service. The Agreement describes and encompasses the entire agreement between us and you, and supersedes all prior or contemporaneous agreements, representations, warranties and understandings with respect to the Service, the content and computer programs provided by or through the mobile app/service, and the subject matter of this Agreement. If you wish to become a member of this service and communicate with other members, please read these terms of use carefully before using our mobile app/service and its services. By accessing this mobile app/service or using any part of the mobile app/service or any content or services hereof, you agree to become bound by these terms and conditions. If you do not agree to all the terms and conditions, then you may not access the mobile app/service or use the content or any services in the mobile app/service. Amendments to this agreement can be made and effected by us from time to time without specific notice to your end. Agreement posted on the mobile app/service reflects the latest agreement and you should carefully review the same before you use our mobile app/service.
+Last Revised: Sept, 3rd 2015
 
-# ELIGIBILITY
+Our privacy policy applies to information we collect when you use or access our website, application, or just interact with us. We may change this privacy policy from time to time. Whenever we make changes to this privacy policy, the changes are effective immediately after we post the revised privacy policy (as indicated by revising the date at the top of our privacy policy). We encourage you to review our privacy policy whenever you access our services to stay informed about our information practices and the ways you can help protect your privacy.
 
-This mobile app/service including its tools, applications and services are intended solely for access and use by individual who are at least fifteen (15) years old and above. By accessing and using our mobile app/service including its tools, applications and services, you warrant and represent that you are at least fifteen (15) years old and with full authority, right, and capacity to enter into this Agreement and to abide by all of the terms and conditions of this Agreement.
+## Collection of Information
 
-# USE OF THE MOBILE APP/SERVICE & PROHIBITIONS
+### Information You Provide to Us
 
-This mobile app/service allows you to join Bible networks, follow other users, read Bible verses, make tags for Bible verses, and make some comments or make social activities, and communicate with other members. You understand and agree, however, that you will use this mobile app/service including its tools and services with full sense of responsibility and in a manner that is consistent with these Terms and in such a way as to ensure compliance with all applicable laws and regulations. You agree that you will use the mobile app/service and its services in compliance with all applicable local, state, national, and international laws, rules and regulations, including any laws regarding the transmission of technical data exported from your country of residence and all United States export control laws.
+We collect information you provide directly to us. For example, we collect information when you participate in any interactive features of our services, fill out a form, request customer support, provide any contact or identifying information or otherwise communicate with us. The types of information we may collect include your name, email address, and other contact or identifying information you choose to provide.
 
-You may view, download for collection purposes only, and print pages or other contents from One Verse BIBLE mobile app/service (One Verse BIBLE App and any sub-domain sites) for your own personal use, subject to the restrictions set out below and elsewhere in these terms of use.
+### Information We Collect Automatically When You Use the Services
 
-(a) you must not use our mobile app/service, including its services and or tools if you are not able to form legally binding contracts, are under the age of 15, or are temporarily or indefinitely suspended from using our mobile app/service, services, or tools
-(b) you should not post any comments, tags, messages, and or contents that are inappropriate and fails to observe sense of decency and or would offend other persons;
-(c) you should not post any comments, tags, messages, and or contents that are not related to Christianity, but related to other religion and or religious contents;
-(d) you must not republish, sell, rent or sub-license any materials from this mobile app/service including republication on another mobile app/service;
-(e) you must not collect and disclose information about usersâ€™ personal information;
-(f) you must not reproduce, duplicate, copy or otherwise exploit material on our mobile app/service for a commercial purpose
-(g) you must not post false, inaccurate, misleading, defamatory, or libelous content;
-(h) you must not take any action that may damage the overall system.
-(i) You must not use our mobile app/service in any way that causes, or may cause, damage to the mobile app/service or impairment of the availability or accessibility of the mobile app/service; or in any way which is unlawful, illegal, fraudulent or harmful, or in connection with any unlawful, illegal, fraudulent or harmful purpose or activity.
+When you access or use our services, we automatically collect information about you, including:
 
-# REGISTRATION / MEMBER ACCOUNT
+Your email address, name, profile pictures (if using social login; Facebook, Twitter, Google, and etc.)
 
-As a condition of becoming a member of One Verse BIBLE App including the use of its tools, applications and services, you are required to register with the mobile app/service and be required to provide password and user name if not logged in using other Social Login such as Facebook or Google. You are also required to be Christian to use this mobile app/service and agree to the Faith Statement provided on registration. You must complete the full registration process and shall provide the mobile app/service with accurate, complete, and updated registration information. Failure to do so shall constitute a breach of the Terms of Use, which may result in immediate termination of your account.
-You are entirely responsible for maintaining the confidentiality of your password. You agree not to use the Member Account, Member profile, username, or password of another Member at any time. You agree to notify us immediately if you suspect any unauthorized use of your Member Account or Member profile or access to your password. You are solely responsible for any and all use of your Member Account and Member profile. You must not transmit any worms or viruses or any code of a destructive nature. Any information provided by you or gathered by the mobile app/service or third parties during any visit to the mobile app/service shall be subject to the terms of One Verse BIBLE App's Privacy Policy.
-In addition, you may not register for more than one Member Account, register for a Member Account on behalf of an individual other than yourself or register a Member Account on behalf of any group or entity. Furthermore, you may not use or attempt to use another's Member Account without authorization from us or create a false identity on our Services.
+* **Log Information**: We log information about your use of our services, including the type of browser you use, access times, pages viewed, your IP address and the page you visited before navigating to our services.
+* **Device Information**: We collect information about the device you use to access our services, including the hardware model, and operating system and version.
+* **Location Information**: We may collect information about the location of your device each time you access or use one of our mobile applications or otherwise consent to the collection of this information.
+* **Information Collected by Cookies and Other Tracking Technologies**: We use various technologies to collect information, and this may include sending cookies to your device. Cookies are small data files stored on your hard drive or in your device memory that helps us to improve our services and your experience, see which areas and features of our services are popular and count visits.
 
-# NON-COMMERCIAL USE BY MEMBERS.
+### Information We Collect From Other Sources
 
-Members on this mobile app/service are prohibited to use the services of the mobile app/service in connection with any commercial endeavors or ventures. This includes providing links to other mobile app/services, whether deemed competitive to this mobile app/service or not. Juridical persons or entities including but not limited to organizations, companies, and/or businesses may not become Members of One Verse BIBLE App and should not use the mobile app/service for any purpose.
+In order to provide you with access to the Service, or to provide you with better service in general, we may combine information obtained from other sources (for example, a third-party service whose application you have authorized or used to sign in) and combine that with information we collect through our services.
 
-# ALL MATERIALS POSTED BY YOU
+## Use of Information
 
-You are responsible for the content of your communications, messages and posts, and its consequences. We reserves the right to terminate your registration if we become aware, at our sole discretion, that you are violating any of the guidelines set forth in this agreement and privacy policy. While we want to encourage an open exchange of information and ideas, yet, we do not all review content, comments, and tags made in public-posting areas on the mobile app/service. You can expect these areas to include information and opinions from a variety of individuals and organizations other than us. We do not endorse or guarantee the accuracy, integrity or quality of any posting, regardless of whether the posting comes from a user, from a celebrity or 'expert' guest, or from a member of our staff.
-By participating in One Verse BIBLE App, you understand and agree not to post or transmit any material that, in our judgment, is defamatory, abusive, obscene, threatening or unlawful in any way, or any material that infringes on the rights of others or contains any virus or other computer programming routine which may interfere with or damage the mobile app/service or otherwise interrupt on the ability of others to use or enjoy the same, or non-Christianity related posts. We reserve the right to delete, move or edit any postings that come to our attention that we consider unacceptable or inappropriate, whether for legal or for any other reason. Furthermore, we reserve the right to deny access to anyone who we believe, in our sole discretion, has in any way breached these Terms or where we reasonably believe a user does not comply with any relevant age restrictions on the mobile app/service.
+We use information about you for various purposes, including to:
 
-# WARRANTY DISCLAIMER AND EXCLUSIONS / LIMITATIONS OF LIABILITY
+* Provide, maintain and improve our services;
+* Provide services you request, process transactions and to send you related information;
+* Send you technical notices, updates, security alerts and support and administrative messages;
+* Respond to your comments, questions and requests and provide customer service;
+* Communicate with you about news and information related to our service;
+* Monitor and analyze trends, usage and activities in connection with our services; and
+* Personalize and improve our services.
 
-You represent and warrant that (a) all of the information provided by you to our mobile app/service to participate in the Service is correct and current; and (b) you have all necessary right, power and authority to enter into this Agreement and to perform the acts required of you here under.
-You hereby accepts and agree that it is beyond our control, and no duty to take any action regarding: which users gain access to the mobile app/service or use the Services; what effects the Content may have on you; how you may interpret or use the Content; or what actions you may take as a result of having been exposed to the Content. You release us from all liability for you having acquired or not acquired Content through the mobile app/service or the Services.
-It should noted that the mobile app/service or Services may contain, or direct you to mobile app/service containing, information or data from our member that some people may find offensive or inappropriate. We make no representations concerning any content (provided by user) contained in or accessed through the mobile app/service or Services, and we will not be responsible or liable for the accuracy, copyright compliance, legality or decency of material contained in or accessed through the mobile app/service or the Services. THE SERVICE, CONTENT, AND mobile app/service ARE PROVIDED ON AN 'AS IS' BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT.
-In addition, we make no representation that the operation of our mobile app/service will be uninterrupted or error-free, and we will not be liable for the consequences of any interruptions or errors. We may change, restrict access to, suspend or discontinued the mobile app/service or any part of it at anytime. The information, content and services on the mobile app/service are provided on an â€œas isâ€ basis. When you use the mobile app/service and or participate herein, you understand and agree that you participate at your own risk.
+By accessing and using our services, you consent to the processing and transfer of your information in and to the United States and other countries.
 
-# INTELLECTUAL PROPERTY RIGHTS
+## Sharing of Information
 
-The Web allows people throughout the world to share valuable information, ideas and creative works. To ensure continued open access to such materials, we all need to protect the rights of those who share their creations with us. Although we make the mobile app/service freely accessible, we don't intend to give up our rights, or anyone else's rights, to the materials appearing on them. The materials available on the mobile app/service shall remain the property of One Verse BIBLE App and/or its licensors, and are protected by copyright, trademark and other intellectual property laws. You acquire no proprietary interest in any such rights. Furthermore, you may not remove or obscure the copyright notice or any other notices contained in the mobile app/service or anything retrieved or downloaded from them.
-You hereby acknowledge that all rights, titles and interests, including but not limited to rights covered by the Intellectual Property Rights, in and to the mobile app/service, and that You will not acquire any right, title, or interest in or to the mobile app/service except as expressly set forth in this Agreement. You will not modify, adapt, translate, prepare derivative works from, decompile, reverse engineer, disassemble or otherwise attempt to derive source code from any of our services, software, or documentation, or create or attempt to create a substitute or similar service or product through use of or access to the Program or proprietary information related thereto.
-CONFIDENTIALITY
+We may share personal information about you as follows:
 
-You agree not to disclose information you obtain from us and or from our clients, advertisers, suppliers and forum members. All information submitted to by an end-user customer pursuant to a Program is proprietary information of One Verse BIBLE App. Such customer information is confidential and may not be disclosed. Publisher agrees not to reproduce, disseminate, sell, distribute or commercially exploit any such proprietary information in any manner.
+* With third party vendors and other service providers who need access to your information to carry out work on our behalf, such as Facebook and Google
+* If we believe disclosure is reasonably necessary to comply with any applicable law, regulation, legal process or governmental request;
+* To enforce applicable user agreements or policies, including our Terms of Service and to protect us, our users or the public from harm or illegal activities;
+* In connection with any merger, sale of One Verse BIBLE assets, financing or acquisition of all or a portion of our business to another company; and
+* If we notify you through our services (or in our privacy policy) that the information you provide will be shared in a particular manner and you provide such information.
 
-# NON-ASSIGNMENT OF RIGHTS
+We may also share aggregated or anonymized information that does not directly identify you.
 
-Your rights of whatever nature cannot be assigned nor transferred to anybody, and any such attempt may result in termination of this Agreement, without liability to us. However, we may assign this Agreement to any person at any time without notice.
+## Third Party Analytics
 
-# WAIVER AND SEVERABILITY OF TERMS.
+We may allow third parties to provide analytics services. These third parties may use cookies, web beacons and other technologies to collect information about your use of the services and other websites, including your IP address, web browser, pages viewed, time spent on pages, links clicked and conversion information. This information may be used by us and third parties to, among other things, analyze and track data, determine the popularity of certain content and other websites and better understand your online activity. Our privacy policy does not apply to, and we are not responsible for, third party cookies, web beacons or other tracking technologies and we encourage you to check the privacy policies of these third parties to learn more about their privacy practices.
 
-Failure of the One Verse BIBLE App to insist upon strict performance of any of the terms, conditions and covenants hereof shall not be deemed a relinquishment or waiver of any rights or remedy that the we may have, nor shall it be construed as a waiver of any subsequent breach of the terms, conditions or covenants hereof, which terms, conditions and covenants shall continue to be in full force and effect.
-No waiver by either party of any breach of any provision hereof shall be deemed a waiver of any subsequent or prior breach of the same or any other provision.
-In the event that any provision of these Terms and Conditions is found invalid or unenforceable pursuant to any judicial decree or decision, such provision shall be deemed to apply only to the maximum extent permitted by law, and the remainder of these Terms and Conditions shall remain valid and enforceable according to its terms.
+## Security
 
-# ENTIRE AGREEMENT
+We take reasonable measures to help protect personal information from loss, theft, misuse and unauthorized access, disclosure, alteration and destruction.
 
-This Agreement shall be governed by and construed in accordance with the substantive laws of SOCIALLOC, without any reference to conflict-of-laws principles. The Agreement describes and encompasses the entire agreement between us and you, and supersedes all prior or contemporaneous agreements, representations, warranties and understandings with respect to the mobile app/service, the contents and materials provided by or through the mobile app/service, and the subject matter of this Agreement.
 
-# CHOICE OF LAW; JURISDICTION; FORUM
+### Cookies
 
-Any dispute, controversy or difference which may arise between the parties out of, in relation to or in connection with this Agreement is hereby irrevocably submitted to the exclusive jurisdiction of the courts of San Jose, CA 95126 United States, to the exclusion of any other courts without giving effect to its conflict of laws provisions or your actual state or country of residence.
+Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject browser cookies. Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our services.
 
-# TERM
+### Promotional Communications
 
-This Agreement will remain in full force and effect while you use the mobile app/service. You may terminate your membership at any time for any reason by contacting us at codeinfaith.io@gmail.com. We may terminate your membership for any reason at any time. If you are using a paid version of the mobile app/service and we terminate your membership in the Service because you have breached this Agreement, you will not be entitled to any refund of unused subscription fees. Even after your membership is terminated, certain sections of this Agreement will remain in effect.
+You may opt out of receiving any promotional emails from us by following the instructions in those emails. If you opt out, we may still send you non-promotional communications, such as those about your account or our ongoing business relations.
+
+### Your California Privacy Rights
+
+California law permits residents of California to request certain details about how their information is shared with third parties for direct marketing purposes.  If you are a California resident and would like to make such a request, please contact us at codeinfaith.io@gmail.com.  However, please note that under the law, Services such as ours that permit California residents to opt in to, or opt out of, this type of sharing are not required to provide such information upon receiving a request, but rather may respond by notifying the user of his or her right to prevent the disclosure.  To opt out of having information about you shared with third parties for direct marketing purposes, please contact codeinfaith.io@gmail.com
+
+## Contact Us
+
+If you have any questions about this privacy policy, please contact us via codeinfaith.io@gmail.com
