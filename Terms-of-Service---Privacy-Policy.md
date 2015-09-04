@@ -1,4 +1,4 @@
-# One Verse BIBLE PRIVACY POLICY
+# One Verse BIBLE Privacy Policy
 
 Last Revised: Sept, 3rd 2015
 
